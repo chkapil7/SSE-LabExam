@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+
+# Keys & Secrets
+*.key
+*.bak
+/secrets/
+.key/
+
+# Build & Containers
+*.bin
+*.enc
+*.out
+*.db
+Dockerfile.*
+*.tar
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tests
+.coverage
+pytest_cache/

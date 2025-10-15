@@ -1,0 +1,33 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="attack-tree" name="Attack Tree">
+    <mxGraphModel dx="1090" dy="666" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="root" value="Compromise Encrypted Data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc" vertex="1" parent="1">
+          <mxGeometry x="120" y="60" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="root" target="2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="2" value="Obtain Key" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc" vertex="1" parent="1">
+          <mxGeometry x="60" y="180" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="root" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="3" value="Break Crypto / Tamper" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="220" y="180" width="200" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="2" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="4" value="Read key.key" style="whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="270" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="2" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="5" value="Steal K8s Secret" style="whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="170" y="270" width="140" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="3" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="6" value="Modify token" style="whiteSpace=wrap;html=1" vertex="1" parent="1">
+          <mxGeometry x="240" y="270" width="120" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

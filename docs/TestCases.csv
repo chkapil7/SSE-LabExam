@@ -1,0 +1,6 @@
+TestCaseID,Action,Input,ExpectedOutput,Notes
+TC1,keygen,key.key,key.key created with 0600 perms,Ensure no console prints of key
+TC2,encrypt,README.md,README.md.enc present,Output not overwritten unless --force
+TC3,verify,README.md.enc,Verification success,Fail with wrong key
+TC4,decrypt,README.md.enc,README.md recovered to README.md.dec,InvalidToken if wrong key
+TC5,error_missing_file,missing.txt,Error printed,Exit code non-zero

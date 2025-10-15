@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: secure-encryptor
+  namespace: sfe
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: secure-encryptor
+  template:
+    metadata:
+      labels:
+        app: secure-encryptor
+    spec:
+      containers:
+        - name: cli
+          image: secure-file-encryptor:latest   # local image from Docker Desktop
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: KEY_PATH
+              value: "/secrets/key.key"
+          volumeMounts:
+            - name: keyvol
+              mountPath: /secrets
+              readOnly: true
+          # keep the container alive so you can exec commands
+          command: ["sh","-lc","sleep infinity"]
+      volumes:
+        - name: keyvol
+          secret:
+            secretName: sfe-key
